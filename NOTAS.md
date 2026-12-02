@@ -26,7 +26,7 @@ el enlace `https://wa.me/c/573169859773`. Buscar chats donde un mensaje saliente
 ## Conteo de entregas (DROPI, estado ENTREGADO, por mes de creación)
 
 | Momento | Septiembre | Octubre | Noviembre | Diciembre |
-|---|---|---|------|
+|---|---|---|---|---|
 | 10 oct 2026, ~9:05 a. m. (base) | 4.725 | 719 |
 | 10 oct 2026, ~7:10 p. m. (parcial) | 4.731 | 843 |
 | 10 oct 2026, 10:00 p. m. (cierre) | 4.732 | 845 |
