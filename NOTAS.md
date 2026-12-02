@@ -25,8 +25,8 @@ el enlace `https://wa.me/c/573169859773`. Buscar chats donde un mensaje saliente
 
 ## Conteo de entregas (DROPI, estado ENTREGADO, por mes de creación)
 
-| Momento | Septiembre | Octubre | Noviembre |
-|---|---|---|---|
+| Momento | Septiembre | Octubre | Noviembre | Diciembre |
+|---|---|---|------|
 | 10 oct 2026, ~9:05 a. m. (base) | 4.725 | 719 |
 | 10 oct 2026, ~7:10 p. m. (parcial) | 4.731 | 843 |
 | 10 oct 2026, 10:00 p. m. (cierre) | 4.732 | 845 |
@@ -81,6 +81,7 @@ el enlace `https://wa.me/c/573169859773`. Buscar chats donde un mensaje saliente
 | 28 nov 2026, 10:12 p. m. (cierre) | 4.773 | 4.501 | 4.481 |
 | 29 nov 2026, 10:12 p. m. (cierre; domingo) | 4.773 | 4.501 | 4.523 |
 | 30 nov 2026, 10:12 p. m. (cierre) | 4.773 | 4.501 | 4.818 |
+| 1 dic 2026, 10:12 p. m. (cierre) | 4.773 | 4.501 | 5.051 | 0 |
 
 **Septiembre 2026 CERRADO (28 oct, pedido de Johana): total definitivo 4.773 entregados (≈ $181,4M a $38.000 c/u). Ya no se consulta ni se reporta; su columna queda fija.**
 
