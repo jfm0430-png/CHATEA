@@ -111,6 +111,7 @@ el enlace `https://wa.me/c/573169859773`. Buscar chats donde un mensaje saliente
 | 28 dic 2026, 10:06 p. m. (cierre) | 4.773 | 4.500 | 5.949 | 4.940 |
 | 29 dic 2026, 10:06 p. m. (cierre) | 4.773 | 4.500 | 5.949 | 5.241 |
 | 30 dic 2026, 10:06 p. m. (cierre) | 4.773 | 4.500 | 5.949 | 5.612 |
+| 31 dic 2026, 10:06 p. m. (cierre; fin de año) | 4.773 | 4.500 | 5.949 | 5.922 |
 
 **Septiembre 2026 CERRADO (28 oct, pedido de Johana): total definitivo 4.773 entregados (≈ $181,4M a $38.000 c/u). Ya no se consulta ni se reporta; su columna queda fija.**
 
